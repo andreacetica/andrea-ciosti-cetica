@@ -28,3 +28,5 @@
 - bacchette-batteria
 - accordare-batteria
 - tony-williams
+- xilofono-prime-scale
+- steve-gadd-50-ways

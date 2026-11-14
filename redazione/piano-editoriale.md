@@ -81,7 +81,7 @@ English text (markdown)…
 - [x] lezione | Il groove a sedicesimi: dal rock al funk in 4 passaggi
 - [x] lezione | L'indipendenza mani-piedi: esercizi graduali per principianti
 - [x] lezione | Accordare la batteria: le basi per un suono che funziona
-- [ ] lezione | Xilofono: le prime scale a due bacchette
+- [x] lezione | Xilofono: le prime scale a due bacchette
 - [ ] lezione | Il flam: il rudimento che dà "spessore" al colpo
 - [ ] lezione | Leggere la batteria: le note sul pentagramma in 10 minuti
 - [ ] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
@@ -110,7 +110,7 @@ English text (markdown)…
 - [x] nozione | Timpani, rullante, grancassa: le percussioni dell'orchestra spiegate semplici
 - [x] nozione | Bacchette: legno, punta, peso — come scegliere quelle giuste
 - [x] storia | Tony Williams: il ragazzo che rivoluzionò il jazz a 17 anni
-- [ ] storia | Steve Gadd e il groove di "50 Ways to Leave Your Lover"
+- [x] storia | Steve Gadd e il groove di "50 Ways to Leave Your Lover"
 - [ ] nozione | Le percussioni latine: congas, bongos, timbales e il ruolo della clave
 - [ ] storia | Evelyn Glennie: la percussionista che ascolta con tutto il corpo
 - [ ] storia | John Bonham e il suono di "When the Levee Breaks"
@@ -160,6 +160,8 @@ English text (markdown)…
 - 2026-10-30 — nozione — Le storie dietro le tue bacchette: un timpanista, un batterista di Niagara Falls e le sigle 5A e 7A — content/articoli/bacchette-batteria.md
 - 2026-11-06 — lezione — Accordare la batteria: perché il tuo tom suona come una scatola (e come sistemarlo) — content/articoli/accordare-batteria.md
 - 2026-11-06 — storia — Tony Williams: il ragazzo che a 17 anni entrò nel quintetto di Miles Davis — content/articoli/tony-williams.md
+- 2026-11-13 — lezione — Xilofono per batteristi: le prime scale a due bacchette, mano per mano — content/articoli/xilofono-prime-scale.md
+- 2026-11-13 — storia — Steve Gadd e "50 Ways to Leave Your Lover": il groove nato tra una ripresa e l'altra — content/articoli/steve-gadd-50-ways.md
 
 ## SEO (per farsi trovare su Google)
 
