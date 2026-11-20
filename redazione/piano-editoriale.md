@@ -82,7 +82,7 @@ English text (markdown)…
 - [x] lezione | L'indipendenza mani-piedi: esercizi graduali per principianti
 - [x] lezione | Accordare la batteria: le basi per un suono che funziona
 - [x] lezione | Xilofono: le prime scale a due bacchette
-- [ ] lezione | Il flam: il rudimento che dà "spessore" al colpo
+- [x] lezione | Il flam: il rudimento che dà "spessore" al colpo
 - [ ] lezione | Leggere la batteria: le note sul pentagramma in 10 minuti
 - [ ] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
 - [ ] lezione | Il tamburello a cornice italiano: le basi della tecnica (Facchin)
@@ -111,7 +111,7 @@ English text (markdown)…
 - [x] nozione | Bacchette: legno, punta, peso — come scegliere quelle giuste
 - [x] storia | Tony Williams: il ragazzo che rivoluzionò il jazz a 17 anni
 - [x] storia | Steve Gadd e il groove di "50 Ways to Leave Your Lover"
-- [ ] nozione | Le percussioni latine: congas, bongos, timbales e il ruolo della clave
+- [x] nozione | Le percussioni latine: congas, bongos, timbales e il ruolo della clave
 - [ ] storia | Evelyn Glennie: la percussionista che ascolta con tutto il corpo
 - [ ] storia | John Bonham e il suono di "When the Levee Breaks"
 - [ ] nozione | La marimba e il vibrafono: le percussioni che "cantano"
@@ -162,6 +162,8 @@ English text (markdown)…
 - 2026-11-06 — storia — Tony Williams: il ragazzo che a 17 anni entrò nel quintetto di Miles Davis — content/articoli/tony-williams.md
 - 2026-11-13 — lezione — Xilofono per batteristi: le prime scale a due bacchette, mano per mano — content/articoli/xilofono-prime-scale.md
 - 2026-11-13 — storia — Steve Gadd e "50 Ways to Leave Your Lover": il groove nato tra una ripresa e l'altra — content/articoli/steve-gadd-50-ways.md
+- 2026-11-20 — lezione — Il flam: cos'è e come si studia il colpo a due bacchette che suona come uno solo — content/articoli/flam.md
+- 2026-11-20 — nozione — Percussioni latine: congas, bongos, timbales e la clave, i due legnetti che comandano tutti — content/articoli/percussioni-latine-clave.md
 
 ## SEO (per farsi trovare su Google)
 

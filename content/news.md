@@ -33,3 +33,5 @@
 - tony-williams
 - xilofono-prime-scale
 - steve-gadd-50-ways
+- flam
+- percussioni-latine-clave
