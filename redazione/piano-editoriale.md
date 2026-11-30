@@ -113,7 +113,7 @@ English text (markdown)…
 - [x] storia | Steve Gadd e il groove di "50 Ways to Leave Your Lover"
 - [x] nozione | Le percussioni latine: congas, bongos, timbales e il ruolo della clave
 - [x] storia | Evelyn Glennie: la percussionista che ascolta con tutto il corpo
-- [ ] storia | John Bonham e il suono di "When the Levee Breaks"
+- [x] storia | John Bonham e il suono di "When the Levee Breaks"
 - [ ] nozione | La marimba e il vibrafono: le percussioni che "cantano"
 - [ ] storia | Il "Funky Drummer" di Clyde Stubblefield: il groove più campionato della storia
 - [ ] storia | Zildjian: la famiglia che fa piatti dal 1623 (Facchin)
@@ -165,7 +165,7 @@ English text (markdown)…
 - 2026-11-20 — lezione — Il flam: cos'è e come si studia il colpo a due bacchette che suona come uno solo — content/articoli/flam.md
 - 2026-11-20 — nozione — Percussioni latine: congas, bongos, timbales e la clave, i due legnetti che comandano tutti — content/articoli/percussioni-latine-clave.md
 - 2026-11-28 — lezione — Leggere la batteria: il pentagramma del batterista in 10 minuti (senza conoscere le note) — content/articoli/leggere-batteria-pentagramma.md
-- 2026-11-28 — storia — Evelyn Glennie: la percussionista che ascolta con tutto il corpo — content/articoli/evelyn-glennie.md
+- 2026-11-28 — storia — John Bonham e "When the Levee Breaks": il suono di batteria nato in fondo a una scala — content/articoli/john-bonham-levee.md
 
 ## SEO (per farsi trovare su Google)
 

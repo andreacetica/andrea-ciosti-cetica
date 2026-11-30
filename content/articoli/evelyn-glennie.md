@@ -4,7 +4,7 @@ titolo_it: Evelyn Glennie: la percussionista che ascolta con tutto il corpo
 titolo_en: Evelyn Glennie: the percussionist who listens with her whole body
 data: 2026-11-28
 categoria: storia
-stato: pubblicato
+stato: bozza
 seo_desc_it: Evelyn Glennie, percussionista scozzese profondamente sorda: come sente la musica con il corpo, il Grammy con Solti e la sua carriera da solista.
 seo_desc_en: Evelyn Glennie, the profoundly deaf Scottish percussionist: how she feels music through her body, her Grammy with Solti and her solo career.
 ---
