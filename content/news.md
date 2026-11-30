@@ -35,3 +35,5 @@
 - steve-gadd-50-ways
 - flam
 - percussioni-latine-clave
+- leggere-batteria-pentagramma
+- evelyn-glennie
