@@ -84,7 +84,7 @@ English text (markdown)…
 - [x] lezione | Xilofono: le prime scale a due bacchette
 - [x] lezione | Il flam: il rudimento che dà "spessore" al colpo
 - [x] lezione | Leggere la batteria: le note sul pentagramma in 10 minuti
-- [ ] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
+- [x] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
 - [ ] lezione | Il tamburello a cornice italiano: le basi della tecnica (Facchin)
 - [ ] lezione | I piatti a due dell'orchestra: come si suona un colpo crash (Facchin)
 - [ ] lezione | Le castagnette: tecnica orchestrale e tecnica spagnola (Facchin)
@@ -114,7 +114,7 @@ English text (markdown)…
 - [x] nozione | Le percussioni latine: congas, bongos, timbales e il ruolo della clave
 - [x] storia | Evelyn Glennie: la percussionista che ascolta con tutto il corpo
 - [x] storia | John Bonham e il suono di "When the Levee Breaks"
-- [ ] nozione | La marimba e il vibrafono: le percussioni che "cantano"
+- [x] nozione | La marimba e il vibrafono: le percussioni che "cantano"
 - [ ] storia | Il "Funky Drummer" di Clyde Stubblefield: il groove più campionato della storia
 - [ ] storia | Zildjian: la famiglia che fa piatti dal 1623 (Facchin)
 - [ ] nozione | Gong e tam-tam: non sono la stessa cosa (Facchin)
@@ -166,6 +166,8 @@ English text (markdown)…
 - 2026-11-20 — nozione — Percussioni latine: congas, bongos, timbales e la clave, i due legnetti che comandano tutti — content/articoli/percussioni-latine-clave.md
 - 2026-11-28 — lezione — Leggere la batteria: il pentagramma del batterista in 10 minuti (senza conoscere le note) — content/articoli/leggere-batteria-pentagramma.md
 - 2026-11-28 — storia — John Bonham e "When the Levee Breaks": il suono di batteria nato in fondo a una scala — content/articoli/john-bonham-levee.md
+- 2026-12-05 — lezione — Il triangolo non è uno strumento facile: presa, colpo e tremolo spiegati passo passo — content/articoli/triangolo-tecnica.md
+- 2026-12-05 — nozione — Marimba e vibrafono: le percussioni che cantano, tra un nome africano e un motore elettrico — content/articoli/marimba-vibrafono.md
 
 ## SEO (per farsi trovare su Google)
 

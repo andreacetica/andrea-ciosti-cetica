@@ -34,3 +34,5 @@
 - percussioni-latine-clave
 - leggere-batteria-pentagramma
 - john-bonham-levee
+- triangolo-tecnica
+- marimba-vibrafono
