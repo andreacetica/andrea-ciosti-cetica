@@ -162,12 +162,14 @@ function setMeta(attr, name, content, id) {
 /* ── STATISTICHE (GoatCounter) ───────────────────────────────── */
 // Conta una visita a ogni cambio pagina. In locale (Live Server) non conta nulla.
 let ultimaPaginaContata = null;
+let paginaNonTrovata = false; // true quando l'ultima pagina mostrata è un 404
 function contaVisita(path, tentativi = 0) {
   if (['localhost', '127.0.0.1', ''].includes(location.hostname)) return;
+  if (paginaNonTrovata) return; // le pagine inesistenti (bot che cercano /wp-login ecc.) non si contano
   if (tentativi === 0 && path === ultimaPaginaContata) return; // es. cambio lingua IT/EN
   const gc = window.goatcounter;
   if (gc && typeof gc.count === 'function') {
-    gc.count({ path: path === '/' ? '/' : path + '/' });
+    gc.count({ path: path === '/' ? '/' : path + '/', title: document.title });
     ultimaPaginaContata = path;
     return;
   }
@@ -204,6 +206,7 @@ async function navigate(path, push = true) {
   updateActiveNav(path);
   scrollTo({ top: 0, behavior: 'instant' });
 
+  paginaNonTrovata = false;
   const app = $('#app');
   app.innerHTML = '<div style="min-height:60vh;display:flex;align-items:center;justify-content:center;"><img class="loader-logo" src="assets/images/logo-ac.svg" alt="" /></div>';
 
@@ -868,6 +871,7 @@ async function renderLezioni() {
   const [raw, blogRaw] = await Promise.all([
     fetchText('content/lezioni.md').catch(() => ''),
     fetchText('content/blog.md').catch(() => ''),
+    loadSettings(),
   ]);
   const { meta, body } = parseFrontmatter(raw);
   const videos = parseLezioniVideos(body);
@@ -914,6 +918,24 @@ async function renderLezioni() {
       </div>
 
       <div class="lezioni-inner">
+
+        <section class="lezioni-prenota reveal">
+          <div class="lezioni-prenota-testo">
+            <h2 class="lezioni-prenota-titolo" data-it="VUOI FARE LEZIONE CON ME?" data-en="WANT TO TAKE LESSONS WITH ME?">${state.lang === 'it' ? 'VUOI FARE LEZIONE CON ME?' : 'WANT TO TAKE LESSONS WITH ME?'}</h2>
+            <p data-it="Lezioni di batteria e percussioni ad Arezzo e Castiglion Fiorentino, per bambini, ragazzi e adulti. Scrivimi e troviamo insieme il giorno giusto." data-en="Drum and percussion lessons in Arezzo and Castiglion Fiorentino, for children, teens and adults. Message me and we'll find the right day together.">${state.lang === 'it' ? 'Lezioni di batteria e percussioni ad Arezzo e Castiglion Fiorentino, per bambini, ragazzi e adulti. Scrivimi e troviamo insieme il giorno giusto.' : "Drum and percussion lessons in Arezzo and Castiglion Fiorentino, for children, teens and adults. Message me and we'll find the right day together."}</p>
+          </div>
+          <div class="lezioni-prenota-azioni">
+            ${(state.settings && state.settings.telefono) ? `
+            <a href="https://wa.me/${String(state.settings.telefono).replace(/[^0-9]/g, '')}?text=${encodeURIComponent(state.lang === 'it' ? 'Ciao Andrea, vorrei informazioni sulle lezioni: ' : "Hi Andrea, I'd like some information about lessons: ")}" target="_blank" rel="noopener" class="btn-primary" data-it="SCRIVIMI SU WHATSAPP" data-en="MESSAGE ME ON WHATSAPP">
+              ${state.lang === 'it' ? 'SCRIVIMI SU WHATSAPP' : 'MESSAGE ME ON WHATSAPP'}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>` : ''}
+            <a href="/contatti/" data-link="/contatti" class="btn-text" data-it="TUTTI I CONTATTI" data-en="ALL CONTACTS">
+              ${state.lang === 'it' ? 'TUTTI I CONTATTI' : 'ALL CONTACTS'}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </section>
 
         ${libroTitolo ? `
         <section class="libro-hero reveal">
@@ -1259,6 +1281,7 @@ async function renderPrivacy() { await renderLegalPage('privacy.md', 'privacy', 
 async function renderCookie()  { await renderLegalPage('cookie.md', 'cookie', 'Cookie Policy'); }
 
 function render404() {
+  paginaNonTrovata = true;
   updateSEO({ title: '404 — Pagina non trovata' });
   $('#app').innerHTML = `
     <div class="error-page page-enter">
