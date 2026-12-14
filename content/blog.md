@@ -36,3 +36,6 @@
 - john-bonham-levee
 - triangolo-tecnica
 - marimba-vibrafono
+- tamburello-italiano-terzina
+# - funky-drummer-stubblefield
+- purdie-shuffle

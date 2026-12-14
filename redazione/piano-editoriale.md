@@ -27,9 +27,10 @@ Gli argomenti segnati (Facchin) vengono dal libro di Guido Facchin: per usarli l
 - Voce: in prima persona, come Andrea Ciosti Cetica — batterista e percussionista, insegnante di ruolo al Liceo "Dante-Alberti" di Firenze, autore del metodo "Suona la Batteria" (Edizioni Eufonia). Tono caldo, diretto, appassionato, da insegnante che parla a un allievo. Niente toni da enciclopedia.
 - Non inventare MAI esperienze personali di Andrea (concerti, aneddoti, allievi, collaborazioni). Si può parlare del suo modo di insegnare solo in termini generali.
 - Lunghezza: 600–900 parole per lingua.
-- Struttura: un'apertura che aggancia, 3–5 sezioni con titoletti (##), e una chiusura con un invito pratico (esercizio da provare, ascolto consigliato, domanda al lettore).
+- Struttura: un'apertura che aggancia, 3–5 sezioni con titoletti (##), e una chiusura con un invito pratico (nelle LEZIONI un esercizio; nelle STORIE e NOZIONI solo un ascolto consigliato o una domanda al lettore, MAI esercizi).
 - Le LEZIONI devono contenere almeno un esercizio concreto e spiegato passo passo (diteggiatura R/L, tempi di metronomo consigliati).
 - Le STORIE e le NOZIONI devono basarsi su fonti verificate: fare ricerca sul web, controllare date e nomi su almeno due fonti, e chiudere l'articolo con una sezione "## Fonti" (in IT) e "## Sources" (in EN) con i link usati. Se un dato non è verificabile, non scriverlo.
+- FONTI AUTOREVOLI E NIENTE OPINIONI: segui la regola "Solo fonti autorevoli" in redazione/linee-guida-contenuti.md (due fonti autorevoli e indipendenti per ogni fatto, niente blog/Substack/Songfacts/Grunge, Wikipedia mai da sola, niente superlativi o giudizi non attribuiti, niente nessi di causa non dimostrati).
 - Niente immagini prese dal web (diritti d'autore): l'articolo usa la copertina grafica automatica della sua categoria.
 - Niente citazioni lunghe da libri o interviste: al massimo una frase breve tra virgolette, con la fonte.
 - Inglese: traduzione naturale, non letterale.
@@ -85,7 +86,7 @@ English text (markdown)…
 - [x] lezione | Il flam: il rudimento che dà "spessore" al colpo
 - [x] lezione | Leggere la batteria: le note sul pentagramma in 10 minuti
 - [x] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
-- [ ] lezione | Il tamburello a cornice italiano: le basi della tecnica (Facchin)
+- [x] lezione | Il tamburello a cornice italiano: le basi della tecnica (Facchin)
 - [ ] lezione | I piatti a due dell'orchestra: come si suona un colpo crash (Facchin)
 - [ ] lezione | Le castagnette: tecnica orchestrale e tecnica spagnola (Facchin)
 - [ ] lezione | Il piatto sospeso: zone di percussione, rullo e smorzamento (Facchin)
@@ -115,7 +116,8 @@ English text (markdown)…
 - [x] storia | Evelyn Glennie: la percussionista che ascolta con tutto il corpo
 - [x] storia | John Bonham e il suono di "When the Levee Breaks"
 - [x] nozione | La marimba e il vibrafono: le percussioni che "cantano"
-- [ ] storia | Il "Funky Drummer" di Clyde Stubblefield: il groove più campionato della storia
+- [x] storia | Lo shuffle di Bernard Purdie: il groove nato da un treno
+- [x] storia | Il "Funky Drummer" di Clyde Stubblefield: il groove più campionato della storia (scritto il 2026-12-14 e ricontrollato su fonti autorevoli, in BOZZA: per pubblicarlo metti "stato: pubblicato", togli # in content/blog.md e content/news.md e sposta social/caroselli/_bozze/2026-12-14-funky-drummer-stubblefield in social/caroselli/)
 - [ ] storia | Zildjian: la famiglia che fa piatti dal 1623 (Facchin)
 - [ ] nozione | Gong e tam-tam: non sono la stessa cosa (Facchin)
 - [ ] nozione | Il triangolo: dalle bande militari turche all'orchestra (Facchin)
@@ -168,6 +170,8 @@ English text (markdown)…
 - 2026-11-28 — storia — John Bonham e "When the Levee Breaks": il suono di batteria nato in fondo a una scala — content/articoli/john-bonham-levee.md
 - 2026-12-05 — lezione — Il triangolo non è uno strumento facile: presa, colpo e tremolo spiegati passo passo — content/articoli/triangolo-tecnica.md
 - 2026-12-05 — nozione — Marimba e vibrafono: le percussioni che cantano, tra un nome africano e un motore elettrico — content/articoli/marimba-vibrafono.md
+- 2026-12-14 — lezione — Il tamburello italiano: la terzina della pizzica, dove è il tamburo a colpire il dito — content/articoli/tamburello-italiano-terzina.md
+- 2026-12-14 — storia — Lo shuffle di Bernard Purdie: il groove nato da un treno che ha fatto il giro del rock — content/articoli/purdie-shuffle.md
 
 ## SEO (per farsi trovare su Google)
 
