@@ -60,6 +60,8 @@ youtube: https://youtube.com/@andreaciosticetica
 spotify: https://open.spotify.com/artist/5GjTujdCOrZnZWFh38smdR
 facebook: https://www.facebook.com/AndreaCiostiCetica
 tiktok: https://www.tiktok.com/@andreaciosticetica
+# Scheda Google (Maps) delle lezioni: collega il sito al profilo dell'attività
+google_maps: https://maps.google.com/?cid=7555208928346967958
 
 # ── FOOTER ───────────────────────────────────────────────
 anno: 2026

@@ -3,8 +3,8 @@
 # LEZIONI.MD — Pagina Didattica (video lezioni, libro, consigli)
 #
 # TITOLO DELLA PAGINA
-titolo_it: Didattica
-titolo_en: Lessons
+titolo_it: Lezioni di batteria ad Arezzo e Castiglion Fiorentino
+titolo_en: Drum lessons in Arezzo and Castiglion Fiorentino
 intro_it: Lezioni di batteria per bambini, ragazzi e adulti ad Arezzo e Castiglion Fiorentino: dalla prima lezione al palco del saggio.
 intro_en: Drum lessons for kids, teens and adults in Arezzo and Castiglion Fiorentino: from the very first lesson to the recital stage.
 seo_desc_it: Video lezioni, consigli pratici e il mio libro per imparare la batteria.
