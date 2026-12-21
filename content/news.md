@@ -42,3 +42,5 @@
 - tamburello-italiano-terzina
 # - funky-drummer-stubblefield
 - purdie-shuffle
+- piatti-a-due-crash
+- zildjian-storia

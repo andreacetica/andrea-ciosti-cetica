@@ -87,7 +87,7 @@ English text (markdown)…
 - [x] lezione | Leggere la batteria: le note sul pentagramma in 10 minuti
 - [x] lezione | Il triangolo non è uno strumento facile: presa, colpo e tremolo (Facchin)
 - [x] lezione | Il tamburello a cornice italiano: le basi della tecnica (Facchin)
-- [ ] lezione | I piatti a due dell'orchestra: come si suona un colpo crash (Facchin)
+- [x] lezione | I piatti a due dell'orchestra: come si suona un colpo crash (Facchin)
 - [ ] lezione | Le castagnette: tecnica orchestrale e tecnica spagnola (Facchin)
 - [ ] lezione | Il piatto sospeso: zone di percussione, rullo e smorzamento (Facchin)
 - [ ] lezione | Il rullo sul rullante orchestrale: colpi doppi o rullo "pressato"? (Facchin)
@@ -118,7 +118,7 @@ English text (markdown)…
 - [x] nozione | La marimba e il vibrafono: le percussioni che "cantano"
 - [x] storia | Lo shuffle di Bernard Purdie: il groove nato da un treno
 - [x] storia | Il "Funky Drummer" di Clyde Stubblefield: il groove più campionato della storia (scritto il 2026-12-14 e ricontrollato su fonti autorevoli, in BOZZA: per pubblicarlo metti "stato: pubblicato", togli # in content/blog.md e content/news.md e sposta social/caroselli/_bozze/2026-12-14-funky-drummer-stubblefield in social/caroselli/)
-- [ ] storia | Zildjian: la famiglia che fa piatti dal 1623 (Facchin)
+- [x] storia | Zildjian: la famiglia che fa piatti dal 1623 (Facchin)
 - [ ] nozione | Gong e tam-tam: non sono la stessa cosa (Facchin)
 - [ ] nozione | Il triangolo: dalle bande militari turche all'orchestra (Facchin)
 - [ ] storia | La musica dei giannizzeri: come i tamburi turchi conquistarono l'Europa (Facchin)
@@ -172,6 +172,8 @@ English text (markdown)…
 - 2026-12-05 — nozione — Marimba e vibrafono: le percussioni che cantano, tra un nome africano e un motore elettrico — content/articoli/marimba-vibrafono.md
 - 2026-12-14 — lezione — Il tamburello italiano: la terzina della pizzica, dove è il tamburo a colpire il dito — content/articoli/tamburello-italiano-terzina.md
 - 2026-12-14 — storia — Lo shuffle di Bernard Purdie: il groove nato da un treno che ha fatto il giro del rock — content/articoli/purdie-shuffle.md
+- 2026-12-18 — lezione — Piatti a due: come si suona il colpo crash dell'orchestra, passo passo — content/articoli/piatti-a-due-crash.md
+- 2026-12-18 — storia — Zildjian: l'alchimista che cercava l'oro e trovò il suono dei piatti, dal 1623 a oggi — content/articoli/zildjian-storia.md
 
 ## SEO (per farsi trovare su Google)
 
